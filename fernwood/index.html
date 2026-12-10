@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Fernwood: The Living Village</title><meta name="theme-color" content="#789a65"><style>*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#789a65;overscroll-behavior:none}canvas{display:block;width:100vw;height:100dvh;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;outline:none}#game-controls{position:fixed;inset:0;pointer-events:none;z-index:2}#game-controls button{position:absolute;transform:translate(-50%,-50%);background:none;border:0;border-radius:9px;margin:0;padding:0;pointer-events:auto;touch-action:manipulation;color:transparent}#game-controls button:focus{outline:none}#game-controls button:focus-visible{outline:3px solid #fff4b3;box-shadow:0 0 0 5px #453c30}.game-caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}#game-welcome{position:fixed;z-index:3;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom));width:min(calc(100vw - 28px),420px);background:#fff3d5;color:#344938;border:1px solid #a98253;border-radius:17px;padding:13px;box-shadow:0 7px 19px #38483257;text-align:center;font:700 14px Georgia,serif}#game-welcome div{display:flex;justify-content:center;gap:6px;margin-top:9px}#game-welcome button{min-height:44px;min-width:79px;flex:1;border-radius:10px;border:1px solid #a88450;background:#ead49c;color:#3e4c36;font:600 14px system-ui;touch-action:manipulation}#game-welcome button:last-child{background:#dbe6bf}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Fernwood: The Living Village</title><meta name="theme-color" content="#789a65"><style>*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#789a65;overscroll-behavior:none}canvas{display:block;width:100vw;height:100vh;height:100vh;height:100dvh;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;outline:none}#game-controls{position:fixed;inset:0;pointer-events:none;z-index:2}#game-controls button{position:absolute;transform:translate(-50%,-50%);background:none;border:0;border-radius:9px;margin:0;padding:0;pointer-events:auto;touch-action:manipulation;color:transparent}#game-controls button:focus{outline:none}#game-controls button:focus-visible{outline:3px solid #fff4b3;box-shadow:0 0 0 5px #453c30}.game-caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}#game-welcome{position:fixed;z-index:3;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom));width:min(calc(100vw - 28px),420px);background:#fff3d5;color:#344938;border:1px solid #a98253;border-radius:17px;padding:13px;box-shadow:0 7px 19px #38483257;text-align:center;font:700 14px Georgia,serif}#game-welcome div{display:flex;justify-content:center;gap:6px;margin-top:9px}#game-welcome button{min-height:44px;min-width:79px;flex:1;border-radius:10px;border:1px solid #a88450;background:#ead49c;color:#3e4c36;font:600 14px system-ui;touch-action:manipulation}#game-welcome button:last-child{background:#dbe6bf}
 #cake-game[hidden], #cake-game [hidden] { display:none }
 #cake-game {
   position:fixed; inset:0; z-index:12; display:grid; place-items:center;
@@ -6,7 +6,7 @@
   touch-action:none; overscroll-behavior:none; user-select:none;
 }
 #cake-game .cake-stage {
-  position:relative; width:min(100vw,510px,72dvh); height:100dvh; overflow:hidden;
+  position:relative; width:min(100vw,510px,72vh); width:min(100vw,510px,72dvh); height:100vh; height:100dvh; overflow:hidden;
   box-shadow:0 0 70px #241623; background:#9d5980;
 }
 #cake-game canvas { width:100%; height:100%; position:absolute; inset:0 }
@@ -81,7 +81,7 @@
 
 #cake-game .cake-panel .cake-tag-start {min-width:112px;min-height:65px;background:linear-gradient(#657e68,#3c594e);color:#fff3da}
 
-</style></head><body><canvas id="world" aria-label="A continuous woodland adventure. Touch an animal or a place to move and play."></canvas><nav id="game-controls" aria-label="Game controls"></nav><div id="game-caption" class="game-caption" role="status" aria-live="polite"></div><section id="game-welcome" hidden aria-label="Choose an outing">Where should we go?<div><button type="button" data-chapter="memory">Memory</button><button type="button" data-chapter="blueegg">Egg hunt</button><button type="button">Explore</button></div></section><script>/* The MIT License (MIT)
+#game-welcome button{min-width:0;padding:5px 2px}#game-welcome button span{display:block;font-size:26px;line-height:1.25;margin-bottom:3px}</style></head><body><canvas id="world" aria-label="A continuous woodland adventure. Touch an animal or a place to move and play."></canvas><nav id="game-controls" aria-label="Game controls"></nav><div id="game-caption" class="game-caption" role="status" aria-live="polite"></div><section id="game-welcome" hidden aria-label="Choose an outing">Where should we go?<div><button type="button" data-chapter="memory"><span aria-hidden="true">🃏</span>Memory</button><button type="button" data-chapter="blueegg"><span aria-hidden="true">🥚</span>Egg hunt</button><button type="button" data-chapter="cake"><span aria-hidden="true">🍰</span>Cake chase</button><button type="button"><span aria-hidden="true">🌲</span>Explore</button></div></section><script>/* The MIT License (MIT)
 
 Copyright (c) Liam Brummitt and contributors.
 
@@ -7446,7 +7446,7 @@ const instructionModes=new Set([
 ]);
 const checkpointModes=new Set(['villageplay',...instructionModes,'dressparade','tidepeek','minecart','sightwords','lookfind',
  'oddone','number','patterns','patternplus','mathplus','mathminus','missingnum','numbersteps','matrix',
- 'eggfind','trollswap','hencross','acornbowling','bubbleplay','trolls']);
+ 'eggfind','blueegg','trollswap','hencross','acornbowling','bubbleplay','trolls']);
 const guideSpeaker={key:'activity-help',label:'Hear the instructions again',x:1282,y:752,width:65,height:56};
 
 function currentTool(q){return (q.recipe||q.steps)?.[q.phase];}
@@ -9451,8 +9451,8 @@ function makeGame(seed=731){
  }
  function blueState(){return flags.blueMystery||(flags.blueMystery={phase:'idle',plays:0});}
  function blueTrail(){districtReturn=null;if(zone)leaveStage();if(regionId!=='fern')visitRegion('fern');let s=blueState();s.phase='hunt';let dog=entities.find(a=>a.petName==='Gigi');if(!dog)dog=animal('dog',p.x-50,p.y+20,{petName:'Gigi',rx:46});flags.companionKind='dog';flags.companionName='Gigi';flags.companion=dog.id;dog.action='follow';dog.timer=9999;let e=entities.find(a=>a.kind==='bluehide'&&a.spot===s.target);if(e)flags.localTrail={region:'fern',x:e.x,y:e.y,kind:'bluehide'};say('Gigi is ready! Look for the '+['boot','flowerpot','hen basket'][s.target]+'.');}
- function blueSpot(e){let s=blueState();if(s.phase==='hunt'){if(e.spot!==s.target){say('Gigi sniffs. Not here! Remember the picture clue.');emit('squeak');return;}s.phase='hide';s.found=(s.found||0)+1;addTreasure('blueegg');addTreasure('egg');flags.localTrail=null;burst('rainbow',e.x,e.y,12);say('You found the blue egg! Hide one for Gigi. Tap a hiding place.');return;}if(s.phase==='hide'){s.phase='search';s.hide=e.spot;s.searchEnd=clock+10;flags.companion=null;flags.companionKind=null;say('Gigi is looking for your egg!');return;}if(s.phase!=='search')say('Visit the blue egg cottage for a mystery.');}
- function blueWorldStep(dt){let s=flags.blueMystery;if(s?.phase!=='search'||regionId!=='fern')return;let dog=entities.find(a=>a.petName==='Gigi'),e=entities.find(a=>a.kind==='bluehide'&&a.spot===s.hide);if(!dog||!e){s.phase='hide';return;}let d=Math.hypot(e.x-dog.x,e.y-dog.y);if(d>35){let k=Math.min(1,dt*180/d);dog.x+=k*(e.x-dog.x);dog.y+=k*(e.y-dog.y);dog.tx=dog.x;dog.ty=dog.y;dog.timer=.3;dog.moving=true;}if(d<=35||clock>=s.searchEnd){s.phase='done';s.solved=(s.solved||0)+1;flags.companion=dog.id;flags.companionKind='dog';flags.companionName='Gigi';dog.action='follow';dog.timer=9999;burst('rainbow',e.x,e.y,10);say('Gigi found your egg!');emit('happy');}}
+ function blueSpot(e){let s=blueState();if(s.phase==='hunt'){if(e.spot!==s.target){say('Gigi sniffs. Not here! Remember the picture clue.');emit('squeak');return;}s.phase='hide';s.found=(s.found||0)+1;addTreasure('blueegg');addTreasure('egg');flags.localTrail=null;burst('rainbow',e.x,e.y,12);say('You found the blue egg! Hide one for Gigi. Tap a hiding place.');return;}if(s.phase==='hide'){s.phase='search';s.hide=e.spot;flags.companion=null;flags.companionKind=null;say('Gigi is looking for your egg!');return;}if(s.phase!=='search')say('Visit the blue egg cottage for a mystery.');}
+ function blueWorldStep(dt){let s=flags.blueMystery;if(s?.phase!=='search'||regionId!=='fern')return;let dog=entities.find(a=>a.petName==='Gigi'),e=entities.find(a=>a.kind==='bluehide'&&a.spot===s.hide);if(!dog||!e){s.phase='hide';return;}let d=Math.hypot(e.x-dog.x,e.y-dog.y);if(d>35){let k=Math.min(1,dt*180/d);dog.x+=k*(e.x-dog.x);dog.y+=k*(e.y-dog.y);dog.tx=dog.x;dog.ty=dog.y;dog.timer=.3;dog.moving=true;}if(Math.hypot(e.x-dog.x,e.y-dog.y)<=35){s.phase='done';s.solved=(s.solved||0)+1;flags.companion=dog.id;flags.companionKind='dog';flags.companionName='Gigi';dog.action='follow';dog.timer=9999;burst('rainbow',e.x,e.y,10);say('Gigi found your egg!');emit('happy');}}
  function crossRound(q){q.boards=[false,false,false];q.worm=-1;q.wormUsed=false;q.block=(q.seed+q.level)%3;q.hens=Array.from({length:3},(_,i)=>({n:(q.seed+i*4+q.level*3)%12,x:925,y:855+i*115,lane:i,done:false,delay:i*.4,wait:0}));q.wait=0;}
 
  function trollRound(q){q.orders=shuffled([0,1,2]);q.bowls=q.orders.slice();q.swap=shuffled([0,1,2]).slice(0,2);q.served=[];q.selected=-1;q.show=3.2;q.prank=.8;q.react=0;}
@@ -9482,7 +9482,7 @@ function makeGame(seed=731){
  if(m==='snowbelltrail'){q.mount=null;q.choices=horseHerds[regionId]||horseHerds.fern;q.route=null;q.leg=0;q.garland=[];q.travel=0;return true;}
  return false;}
  function favoriteTap(q,x,y){let m=q.mode;if(outingTap(q,x,y))return true;
- if(m==='blueegg'){if(q.wait>0)return true;let c=Math.floor((x-890)/140),r=Math.floor((y-795)/145),i=r*3+c;if(c<0||c>2||r<0||r>1||q.matched.includes(i)||q.up.includes(i))return true;q.up.push(i);emit('wood');if(q.up.length===2){let [a,b]=q.up;if(q.deck[a]===q.deck[b]){q.matched.push(a,b);q.clue=q.deck[a];q.up=[];partyFlash(x,y,'star');say(q.clue===blueState().target?'The blue egg clue! Remember this hiding place.':'A picture match!');emit('happy');if(q.matched.length===6){q.ready=true;q.wait=1.2;}}else q.wait=.8;}return true;}
+ if(m==='blueegg'){if(q.wait>0)return true;let c=Math.floor((x-890)/140),r=Math.floor((y-795)/145),i=r*3+c;if(c<0||c>2||r<0||r>1||q.matched.includes(i)||q.up.includes(i))return true;q.up.push(i);emit('wood');if(q.up.length===2){let [a,b]=q.up;if(q.deck[a]===q.deck[b]){q.matched.push(a,b);q.clue=q.deck[a];q.up=[];partyFlash(x,y,'star');say(q.clue===blueState().target?'The blue egg clue! Remember this hiding place.':'A picture match!');emit('happy');if(q.matched.length===6){q.clue=blueState().target;q.ready=true;q.wait=2;}}else q.wait=.8;}return true;}
  if(m==='hencross'){if(q.wait>0)return true;let lane=clamp(Math.round((y-855)/115),0,2);if(x>980&&x<1210&&y>795&&y<1150){if(lane===q.block){q.block=-1;say('The branch is out of the way!');}else q.boards[lane]=!q.boards[lane];emit('wood');}else if(x>=1210){q.worm=lane;q.wormUsed=false;emit('squeak');}else{let hen=q.hens.find(h=>Math.hypot(h.x-x,h.y-y)<65);if(hen){say(favoriteHens[hen.n]);hen.wait=.3;emit('quack');}}return true;}
  if(m==='snowbelltrail'){if(q.travel>0)return true;if(!q.mount){let c=Math.floor((x-880)/147),r=Math.floor((y-785)/165),a=q.choices[r*3+c];if(c>=0&&c<3&&r>=0&&a){q.mount={name:a[0],kind:a[1],coat:a[2],home:regionId};say(a[0]+' is ready! Choose the stream or butterfly hill.');}return true;}if(q.route===null){if(y<1000)return true;q.route=x<1100?'stream':'hill';q.travel=1.3;emit('ride');return true;}if(q.leg<3&&y>1030){let col=clamp(Math.floor((x-880)/147),0,2);q.garland.push((col+q.leg)%5);q.leg++;q.travel=1.1;partyFlash(x,y,'rainbow');emit('happy');}return true;}
  return false;}
@@ -12708,7 +12708,7 @@ Object.assign(villagePlayModels,{
      if(ride.elapsed>=1.12)visitRegion(ride.to);
    }else transitStep(dt);
    return;
-  }blueWorldStep(dt);if(flags.localTrail?.region===regionId&&Math.hypot(p.x-flags.localTrail.x,p.y-flags.localTrail.y)<90)flags.localTrail=null;if(p.kiteTime>0)p.kiteTime=Math.max(0,p.kiteTime-dt);
+  }blueWorldStep(dt);if(flags.localTrail?.region===regionId&&flags.localTrail.kind!=='bluehide'&&Math.hypot(p.x-flags.localTrail.x,p.y-flags.localTrail.y)<90)flags.localTrail=null;if(p.kiteTime>0)p.kiteTime=Math.max(0,p.kiteTime-dt);
   if(p.jump)p.jump=Math.max(0,p.jump-dt);
   const ride=p.ride;
   if(ride&&['airship','balloonship'].includes(ride.kind)){ride.fly=Math.max(0,(ride.fly||0)-dt);let a=ride.fly;ride.x=ride.ox+Math.sin(a*1.7)*75;ride.y=ride.oy-Math.sin(a/5*Math.PI)*155;p.x=p.tx=ride.x;p.y=p.ty=ride.y-8;if(a<=0){p.ride=null;ride.x=ride.ox;ride.y=ride.oy;}}
@@ -12772,7 +12772,7 @@ Object.assign(villagePlayModels,{
  const score=e=>{let ht=(heights[e.kind]||28)*(e.scale||1),offset=ht*.38,vertical=Math.max(e.rx,ht*.66),rx=e.rx+extra,ry=vertical+extra;return Math.hypot((e.x-x)/rx,(e.y-offset-y)/ry)};
  return entities.filter(e=>!e.dead&&score(e)<1).sort((a,b)=>(score(a)-(a.kind==='villageplay'?.34:a.kind==='venue'?.22:0))-(score(b)-(b.kind==='villageplay'?.34:b.kind==='venue'?.22:0)))[0]
 }
- function target(e){if(!e||e.dead)return;if(!zone&&poleWorldTap(e))return;if(!zone&&e.localGuide){guideTalk(e);return;}if(!zone&&flags.localTrail?.region===regionId&&Math.hypot(e.x-flags.localTrail.x,e.y-flags.localTrail.y)<35)flags.localTrail=null;targetCore(e);identify(e);}
+ function target(e){if(!e||e.dead)return;if(!zone&&poleWorldTap(e))return;if(!zone&&e.localGuide){guideTalk(e);return;}if(!zone&&flags.localTrail?.region===regionId&&flags.localTrail.kind!=='bluehide'&&Math.hypot(e.x-flags.localTrail.x,e.y-flags.localTrail.y)<35)flags.localTrail=null;targetCore(e);identify(e);}
  function tap(x,y){if(p.transit?.tripLine){zooTrainTap(x,y);return 'ride';}if(p.transit)return 'ride';if(party){partyTap(x,y);return 'party'}
    if(!zone&&regionId==='baycitypark'&&x>parkWalkLimit(y)){
      move(x,y);
@@ -12780,11 +12780,21 @@ Object.assign(villagePlayModels,{
      return 'ground';
    }
    let e=hit(x,y,10);if(e){target(e);return e.kind}move(x,y);if(rand()<.45)fx('petal',x,y,{life:.65,scale:.45});return 'ground'}
- function save(){return {version:1,x:zone?(hubPosition?.x||1100):p.x,y:zone?(hubPosition?.y||930):p.y,flags:{...flags},chapter:zone?goal.index:null,chapterDone:goal?.complete||false,progress:takeOutingProgress(),memoryBoard:party?.mode==='memory'?takeMemoryBoard(party):memoryDraft}}
- function restore(a){if(!a||a.version!==1)return;Object.assign(flags,a.flags||{});migrateTreasure();if(flags.region&&flags.region!=='fern'&&places[flags.region])visitRegion(flags.region,'fern',true);if(Number.isFinite(a.x)&&Number.isFinite(a.y)){p.x=p.tx=clamp(a.x,40,W-40);p.y=p.ty=clamp(a.y,40,H-40)}if(flags.blueMystery?.phase==='search')flags.blueMystery.phase='hide';if(flags.egg&&regionId==='fern'){let egg=entities.find(e=>e.kind==='egg');if(egg)egg.dead=true;animal('dragon',p.x+60,p.y,{scale:1.12,action:'follow',timer:50})}if(regionId==='baycitypark')p.x=p.tx=Math.min(p.x,parkWalkLimit(p.y));
+ function save(){
+   const dog=!zone&&regionId==='fern'&&flags.blueMystery?.phase==='search'&&entities.find(e=>e.petName==='Gigi');
+   return {version:1,searchDog:dog?{x:dog.x,y:dog.y}:null,x:zone?(hubPosition?.x||1100):p.x,y:zone?(hubPosition?.y||930):p.y,flags:{...flags},chapter:zone?goal.index:null,chapterDone:goal?.complete||false,progress:takeOutingProgress(),memoryBoard:party?.mode==='memory'?takeMemoryBoard(party):memoryDraft}}
+ function restore(a){if(!a||a.version!==1)return;Object.assign(flags,a.flags||{});migrateTreasure();if(flags.region&&flags.region!=='fern'&&places[flags.region])visitRegion(flags.region,'fern',true);if(Number.isFinite(a.x)&&Number.isFinite(a.y)){p.x=p.tx=clamp(a.x,40,W-40);p.y=p.ty=clamp(a.y,40,H-40)}if(flags.blueMystery?.phase==='search'&&regionId==='fern'){
+   const dog=entities.find(entity=>entity.petName==='Gigi');
+   if(dog&&Number.isFinite(a.searchDog?.x)&&Number.isFinite(a.searchDog?.y)){
+     dog.x=dog.tx=clamp(a.searchDog.x,40,W-40);dog.y=dog.ty=clamp(a.searchDog.y,40,H-40);
+   }
+ }if(flags.egg&&regionId==='fern'){let egg=entities.find(e=>e.kind==='egg');if(egg)egg.dead=true;animal('dragon',p.x+60,p.y,{scale:1.12,action:'follow',timer:50})}if(regionId==='baycitypark')p.x=p.tx=Math.min(p.x,parkWalkLimit(p.y));
    if(validMemoryBoard(a.memoryBoard)){
      memoryDraft=a.memoryBoard;
-     if(chapters[a.chapter]?.id==='memory')enterStage(a.chapter);
+     if(chapters[a.chapter]?.id==='memory'){
+       enterStage(a.chapter);
+       goal.complete=party.done;goal.count=party.done?goal.need:0;
+     }
    }
    const savedMode=chapters[a.chapter]?.id;
    if(petEscapes[savedMode]||savedMode==='henroundup')enterStage(a.chapter);
@@ -12792,7 +12802,11 @@ Object.assign(villagePlayModels,{
    if(checkpointModes.has(savedMode)&&a.progress?.mode===savedMode){
      if((polePlay[savedMode]&&a.progress.exitLabel==='Back to Santa’s Workshop')||a.progress.poleParent)
        districtReturn=chapterIds.santaworkshop;
-     enterStage(a.chapter);putBackOuting(a.progress);
+     const mystery=savedMode==='blueegg'&&flags.blueMystery?{...flags.blueMystery}:null;
+     enterStage(a.chapter);
+     if(mystery)flags.blueMystery=mystery;
+     putBackOuting(a.progress);
+     if(a.chapterDone===false){goal.complete=false;goal.count=0;}
    }
  }
  curateVillageGames('fern');
@@ -12837,7 +12851,7 @@ const picnicProps=[
   {kind:'bait',x:698},{kind:'mound',x:803},{kind:'wall',x:934},{kind:'spoon',x:1140}
 ];
 function newPicnic(alternate=false){
-  return {x:120,target:120,giant:-130,seen:120,aim:120,act:'watch',clock:0,rest:3.6,
+  return {x:120,target:120,giant:-18,seen:120,aim:120,act:'watch',clock:0,rest:.85,
     hidden:false,peek:false,cup:82,prop:-1,handAt:0,handFrom:0,ride:0,rideStart:0,
     sauce:false,splat:-1000,splatT:0,eyebrows:0,cupLift:0,forkT:0,crushed:false,
     started:false,arrived:0,caught:false,caged:false,launched:false,fooled:false,alternate,returnAt:0,steps:0};
@@ -12928,7 +12942,7 @@ function picnicStep(p,dt,notify){
   if(!p.hidden||p.peek)p.seen=p.x;
   if(p.rest>0)return;
   const delta=p.seen-p.giant;
-  const next=nearer(p.giant,p.seen-34,p.hidden&&!p.peek?48:83);
+  const next=nearer(p.giant,p.seen-34,p.hidden&&!p.peek?48:100);
   if(p.splatT>0&&Math.abs(next-p.splat)<30){p.act='miss';p.eyebrows=4;p.splatT=0;p.clock=0;notify('slosh');return;}
   if(Math.abs(next-p.giant)>.001){
     p.steps+=Math.abs(next-p.giant);if(p.steps>=59){p.steps=0;notify('stomp');}
@@ -14534,6 +14548,10 @@ function cakePainter(canvas, atlas, frames, paintings, giants, escapeScenes, ava
       g.restore();
     }
     const px=screen(p.x),py=tableSurface(p.x);
+    if(p.act==='reach'){
+      const warning=Math.min(1,p.clock/1.28);
+      ellipse(screen(p.aim),tableSurface(p.aim)+1,13+warning*14,3+warning*3,'rgba(85,45,55,'+(.24+warning*.26)+')');
+    }
     const extending=['reach','invite','palm'].includes(p.act);
     let hx,hy;
     if(extending){
@@ -15107,7 +15125,7 @@ function mountCakeGame({ saved, atlas, frames, paintings, giants, escapeScenes, 
       const current = race.mode === 'whole' ? race.tier : race.leg;
       progress.textContent = Array.from({length:n}, (_, i) => i <= current ? '◆' : '◇').join(' ');
     }
-    if (state === 'menu' || ['tableWin','pause','perch','win','tag'].includes(state)) icon('↩', 'Return to Giant Country', close);
+    if (state === 'menu' || ['tableWin','pause','perch','win','tag'].includes(state)) icon('↩', 'Leave the cake chase', close);
     if(practice)icon('↩','Back to cake choices',leavePractice);
     if (['table','run','ready','escape','cage','toy'].includes(state)) icon('Ⅱ','Pause',controller.pause);
     icon(saved.muted ? '🔇' : '🔊', saved.muted ? 'Turn sound on' : 'Turn sound off', () => {
@@ -15240,6 +15258,7 @@ function mountCakeGame({ saved, atlas, frames, paintings, giants, escapeScenes, 
   }
 
   canvas.addEventListener('pointerdown', e => {
+    if(e.isPrimary===false)return;
     if(race.state==='table'){
       const rect=canvas.getBoundingClientRect();
       const hit=painter.tableHit(race.table,(e.clientX-rect.left)/rect.width,(e.clientY-rect.top)/rect.height);
@@ -15252,7 +15271,7 @@ function mountCakeGame({ saved, atlas, frames, paintings, giants, escapeScenes, 
       const x=(e.clientX-left)/width, y=(e.clientY-top)/height;
       if(y>.47&&y<.66&&(x<.35||x>.65))controller.escapeAction(x>.65?'edge':'current');
       else if(y>=.64&&y<.81&&x>.48&&x<.86&&!race.escape.flow){
-        race.escape.held=true;canvas.setPointerCapture(e.pointerId);
+        pointer={id:e.pointerId,stomach:true};race.escape.held=true;canvas.setPointerCapture(e.pointerId);
       }
       return;
     }
@@ -15268,7 +15287,7 @@ function mountCakeGame({ saved, atlas, frames, paintings, giants, escapeScenes, 
     controller.steer(lane);
   });
   canvas.addEventListener('pointermove', e => {
-    if (pointer?.id !== e.pointerId || Math.abs(pointer.x-e.clientX)<9) return;
+    if (pointer?.id !== e.pointerId || pointer.stomach || Math.abs(pointer.x-e.clientX)<9) return;
     pointer.x = e.clientX;
     const lane=pickLane(e.clientX,e.clientY);
     if(pointer.lane===lane) return;
@@ -15276,7 +15295,7 @@ function mountCakeGame({ saved, atlas, frames, paintings, giants, escapeScenes, 
     controller.steer(lane);
   });
   for (const name of ['pointerup','pointercancel','lostpointercapture']) canvas.addEventListener(name,e => {
-    if(race.escape?.held){
+    if(race.escape?.held&&pointer?.id===e.pointerId){
       race.escape.held=false;
       if(name==='pointerup')controller.pokeCake();
     }
@@ -15300,6 +15319,7 @@ function mountCakeGame({ saved, atlas, frames, paintings, giants, escapeScenes, 
   });
   document.addEventListener('visibilitychange', () => {
     if (!overlay.hidden && document.hidden) {
+      if(race.escape)race.escape.held=false;
       controller.pause();
       pointer=null;
       save();
@@ -15359,9 +15379,31 @@ function mountCakeGame({ saved, atlas, frames, paintings, giants, escapeScenes, 
 }
 
 (function client(){
- const canvas=document.getElementById('world'),ctx=canvas.getContext('2d',{alpha:false}),game=makeGame();
- let firstVisit=false;
- try{const old=JSON.parse(localStorage.getItem('fernwood-continuous-1'));firstVisit=!old;game.restore(old);if(!old?.flags?.villageUpdate){game.flags.villageUpdate=true;game.p.x=game.p.tx=1100;game.p.y=game.p.ty=1050;}}catch{game.p.x=game.p.tx=1100;game.p.y=game.p.ty=1050}
+ const canvas=document.getElementById('world'),ctx=canvas.getContext('2d',{alpha:false});
+ let game=makeGame();
+ // Older touch browsers can draw the artwork using ordinary canvas paths.
+ if(!ctx.roundRect)ctx.roundRect=function(x,y,width,height,radius=0){
+   const left=Math.min(x,x+width),right=Math.max(x,x+width);
+   const top=Math.min(y,y+height),bottom=Math.max(y,y+height);
+   const r=Math.max(0,Math.min(radius,(right-left)/2,(bottom-top)/2));
+   this.moveTo(left+r,top);this.arcTo(right,top,right,bottom,r);
+   this.arcTo(right,bottom,left,bottom,r);this.arcTo(left,bottom,left,top,r);
+   this.arcTo(left,top,right,top,r);this.closePath();
+ };
+ const saveKey='fernwood-continuous-1';
+ function readVillageSave(key){
+   try{const data=JSON.parse(localStorage.getItem(key));return data?.version===1&&data.flags&&typeof data.flags==='object'?data:null;}catch{return null;}
+ }
+ let firstVisit=true,lastGoodSave=null;
+ for(const key of [saveKey,saveKey+'-backup']){
+   const candidate=readVillageSave(key);
+   if(!candidate)continue;
+   try{game.restore(candidate);lastGoodSave=JSON.stringify(candidate);firstVisit=false;break;}
+   catch{game=makeGame();}
+ }
+ game.flags.villageUpdate=true;
+ if(firstVisit){game.p.x=game.p.tx=1100;game.p.y=game.p.ty=1050;}
+
  let w=0,h=0,dpr=1,scale=1,cx=game.p.x,cy=game.p.y,last=0,time=0,down=null,moved=false,audio,saveTimer=0,seenStage=-1,voiceReady=false;
  const TAU=Math.PI*2,clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
  const palette=['#e8ab98','#e4c877','#aca1c8','#8ebd9c','#efcfab'];
@@ -23811,6 +23853,7 @@ Object.assign(villagePlayArt,{coast:saltwindArt,mermaid:chorusArt,fairy:glenArt,
  if(game.flags.pondBuilt&&['willow','river'].includes(game.region)){E(1800,1370,230,150,'#8fc2bf','#689a98',4);for(let i=0;i<5;i++)petal(1650+i*60,1370+Math.sin(time+i)*10,'#d6b3ce',.7);}}
  function countrysideScenery(e){group(e.x,e.y,e.k,()=>{if(storyScenery(e))return;if(e.kind==='pine'){wood(-7,-16,14,24);for(let i=0;i<4;i++)P([[-45+i*8,-13-i*28],[0,-83-i*22],[45-i*8,-13-i*28]],i%2?'#6c8e79':'#789782','#5d7b68',2);for(let i=0;i<3;i++)L([[-23+i*5,-42-i*28],[0,-48-i*28],[23-i*5,-42-i*28]],'#e4e9e0',5);return;}if(e.kind==='mushroomgrove'){mushroom(-15,0,1.2,'#bc94b8');mushroom(16,8,.75,'#d5ae80');return;}if(e.kind==='orchard'){wood(-5,-28,10,35);E(0,-48,37,34,'#88a56a','#6a8c52',2);for(let i=0;i<5;i++)E(-25+i*12,-45+Math.sin(i)*15,6,6,'#bf7c65','#a0604c');return;}if(e.kind==='stalagmite'){P([[-26,0],[0,-86],[28,0]],'#979599','#77747c',2);gemArt(4,6,-20,.36);return;}if(e.kind==='peak'){P([[-54,0],[0,-145],[54,0]],'#a09f9b','#817f7a',3);P([[-24,-82],[0,-145],[25,-82]],'#eeede2','#c7cbd0',1.5);}else if(e.kind==='dune')E(0,0,55,19,'#cfb17d','#bba06f',1);else if(e.kind==='coral'){for(let i=0;i<5;i++)L([[0,0],[(i-2)*15,-20-i%2*15]],'#cc9d9e',7);}else if(e.kind==='cloud'){for(let i=0;i<3;i++)E(-30+i*30,-10-i%2*10,32,20,'#ecf0e8','#bcccd2');}else if(e.kind==='reed'){for(let i=0;i<6;i++)L([[-15+i*6,0],[-18+i*7,-26-i%2*10]],'#779a6d',3);}else if(e.kind==='tree')tree(e);else if(e.kind==='fern')fern(0,0,1);else E(0,0,22,13,'#a4a59a','#7f8777');});}
 
+ const sceneryBlockers=new Set(['cakearch','villageplay','venue','habitat','culturelandmark','burrowentrance','scenicstop','citycraft','cityplaza','cityegg','favoriteplace','bluehide']);
  function draw(){
   ctx.setTransform(dpr,0,0,dpr,0,0);
   storySurface=null;
@@ -23822,7 +23865,13 @@ Object.assign(villagePlayArt,{coast:saltwindArt,mermaid:chorusArt,fairy:glenArt,
   // Small moving highlights on the pond.
   if(!game.zone&&game.region==='fern'&&game.flags.villageJoy){for(let i=0;i<Math.min(18,game.flags.villageJoy);i++){let x=980+i%6*45,y=1080+Math.floor(i/6)*40;if(visible({x,y},40))petal(x,y,palette[i%5],.8);}}
   if(!game.zone&&game.region==='fern')for(let i=0;i<18;i++){let x=1580+(i*43)%330,y=720+(i*67)%345;let z=Math.sin(time*2+i)*4;L([[x-14,y+z],[x+12,y+z+1]],'#d4e7d080',1.5)}
-  const drawList=game.zone||game.region==='pole'||fieldTripVillages[game.region]?[]:(game.region==='fern'?scenery:curatedScenery()).filter(e=>visible(e,175)&&!game.entities.some(v=>(['cakearch','villageplay','venue','habitat','culturelandmark','burrowentrance','scenicstop','citycraft','cityplaza','cityegg','favoriteplace','bluehide'].includes(v.kind)||v.cityProp)&&Math.hypot(v.x-e.x,v.y-e.y)<110)).map(e=>({e,y:e.y,scenery:true}));
+  const drawList=[];
+  if(!game.zone&&game.region!=='pole'&&!fieldTripVillages[game.region]){
+    const blockers=game.entities.filter(e=>e.cityProp||sceneryBlockers.has(e.kind));
+    for(const e of game.region==='fern'?scenery:curatedScenery()){
+      if(visible(e,175)&&!blockers.some(v=>(v.x-e.x)**2+(v.y-e.y)**2<12100))drawList.push({e,y:e.y,scenery:true});
+    }
+  }
   for(const e of game.entities)if(visible(e,170)&&!e.dead)drawList.push({e,y:e.y+(e.kind==='soap'?100:0)});
   drawList.push({e:game.p,y:game.p.y+1+(game.p.ride?70:0),player:true});drawList.sort((a,b)=>a.y-b.y);
   for(const o of drawList){const e=o.e;if(o.scenery){if(game.region==='fern')drawScenery(e);else if(e.key)paintedTownScenery(e);else countrysideScenery(e);continue}if(o.player){if(e.transit?.tripLine)group(e.x,e.y,1,()=>{tripRailVehicle(e.face);
@@ -23853,7 +23902,7 @@ Object.assign(villagePlayArt,{coast:saltwindArt,mermaid:chorusArt,fairy:glenArt,
    if(welcomeLayer?.tagName==='SECTION')welcomeLayer.hidden=true;
    if(i===0)game.returnHome();else if(i===1)game.openJournal(76);
    else if(i===2)game.openJournal(108);else if(i===3)game.openJournal(109);
-   else if(i===4)game.returnJourney();else game.returnFernwood();
+   else if(i===4)game.returnJourney();else {game.returnFernwood();welcomeReady=true;startWelcome();}
    persist();
  }
 
@@ -23951,7 +24000,7 @@ Object.assign(villagePlayArt,{coast:saltwindArt,mermaid:chorusArt,fairy:glenArt,
      }
      if(q?.done)controls.push(stageButton('restart','Play again',1100,1108,79,77));
    }
-   const signature=controls.map(c=>c.key+'|'+c.label+'|'+c.x.toFixed(1)+'|'+c.y.toFixed(1)).join('~');
+   const signature=controls.map(c=>c.key+'|'+c.label+'|'+c.x.toFixed(1)+'|'+c.y.toFixed(1)+'|'+c.width.toFixed(1)+'|'+c.height.toFixed(1)+'|'+!!c.canvas).join('~');
    if(signature===controlKey)return;
    controlKey=signature;
    const existing=new Map([...controlLayer.children].map(el=>[el.dataset.control,el]));
@@ -23971,7 +24020,8 @@ Object.assign(villagePlayArt,{coast:saltwindArt,mermaid:chorusArt,fairy:glenArt,
    for(const item of welcomeLayer.querySelectorAll('button'))item.onclick=()=>{
      welcomeLayer.hidden=true;welcomeReady=false;activate();
      const chapter=item.dataset.chapter;
-     if(chapter)game.enterStage(game.chapters.findIndex(ch=>ch.id===chapter));
+     if(chapter==='cake')openCakeGame();
+     else if(chapter)game.enterStage(game.chapters.findIndex(ch=>ch.id===chapter));
      persist();
    };
  }
@@ -23983,10 +24033,20 @@ Object.assign(villagePlayArt,{coast:saltwindArt,mermaid:chorusArt,fairy:glenArt,
  welcomeReady=firstVisit;startWelcome();
  function screenPoint(e){const r=canvas.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
  function worldPoint(q){return{x:cx+(q.x-w/2)/scale,y:cy+(q.y-h/2)/scale}}
- canvas.addEventListener('pointerdown',e=>{e.preventDefault();activate();if(welcomeLayer?.tagName==='SECTION')welcomeLayer.hidden=true;let q=screenPoint(e);if(q.y<58){let gap=Math.min(55,(w-52)/5),i=Math.round((q.x-26)/gap);if(i>=0&&i<=5&&Math.abs(q.x-(26+i*gap))<Math.min(24,gap/2)){topAction(i);return;}}let v=worldPoint(q);let result=game.tap(v.x,v.y);down={...q,at:performance.now(),ground:result==='ground',id:e.pointerId};moved=false;try{canvas.setPointerCapture(e.pointerId)}catch{}});
- canvas.addEventListener('pointermove',e=>{if(!down||down.id!==e.pointerId)return;const q=screenPoint(e);if(Math.hypot(q.x-down.x,q.y-down.y)>8)moved=true;if(moved){down.x=q.x;down.y=q.y;down.ground=true;let v=worldPoint(q);if(game.party)game.partySteer(v.x,v.y);else game.move(v.x,v.y)}});
- const release=e=>{if(down?.id===e.pointerId){game.partyRelease();down=null;moved=false}};canvas.addEventListener('pointerup',release);canvas.addEventListener('pointercancel',release);
- function persist(){try{let key='fernwood-continuous-1',raw=JSON.stringify(game.save());if(raw.length<1500000){let prev=localStorage.getItem(key);if(prev&&prev.length<1500000&&Math.random()<.015)localStorage.setItem(key+'-backup',prev);}localStorage.setItem(key,raw);}catch{}}
+ canvas.addEventListener('pointerdown',e=>{e.preventDefault();if(down||e.isPrimary===false)return;activate();if(welcomeLayer?.tagName==='SECTION')welcomeLayer.hidden=true;let q=screenPoint(e);if(q.y<58){let gap=Math.min(55,(w-52)/5),i=Math.round((q.x-26)/gap);if(i>=0&&i<=5&&Math.abs(q.x-(26+i*gap))<Math.min(24,gap/2)){topAction(i);return;}}let v=worldPoint(q);let result=game.tap(v.x,v.y);down={...q,at:performance.now(),ground:result==='ground',id:e.pointerId};moved=false;try{canvas.setPointerCapture(e.pointerId)}catch{}});
+ canvas.addEventListener('pointermove',e=>{if(!down||down.id!==e.pointerId)return;const q=screenPoint(e);if(Math.hypot(q.x-down.x,q.y-down.y)>8)moved=true;if(moved&&(down.ground||game.party)){down.x=q.x;down.y=q.y;down.ground=true;let v=worldPoint(q);if(game.party)game.partySteer(v.x,v.y);else game.move(v.x,v.y)}});
+ const release=e=>{if(down?.id===e.pointerId){game.partyRelease();down=null;moved=false}};canvas.addEventListener('pointerup',release);canvas.addEventListener('pointercancel',release);canvas.addEventListener('lostpointercapture',release);
+ function persist(){
+   try{
+     const raw=JSON.stringify(game.save()),previous=localStorage.getItem(saveKey);
+     if(raw===previous)return;
+     localStorage.setItem(saveKey,raw);
+     const backup=lastGoodSave;
+     lastGoodSave=raw;
+     if(backup&&backup!==raw&&backup.length<1500000)localStorage.setItem(saveKey+'-backup',backup);
+   }catch{}
+ }
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){last=0;if(down){game.partyRelease();down=null;moved=false;}persist();}});
  window.addEventListener('pagehide',persist);
  const cakePaintings=new Image();
  cakePaintings.decoding='async';
@@ -24041,9 +24101,13 @@ Object.assign(villagePlayArt,{coast:saltwindArt,mermaid:chorusArt,fairy:glenArt,
  let nextLight=0;function frame(t){
    if(cakeOpen){last=t;requestAnimationFrame(frame);return;}
    if(game.takeCakeRequest()){openCakeGame();last=t;requestAnimationFrame(frame);return;}
-   if(t>=nextLight){nextLight=t+30000;game.syncLight(michiganLight());}let dt=last?Math.min(.05,(t-last)/1000):.016;last=t;time+=dt;
+   if(t>=nextLight){nextLight=t+30000;game.syncLight(michiganLight());}let dt=last?Math.min(.20,Math.max(0,(t-last)/1000)):.016;last=t;time+=dt;
   if(down&&down.ground&&(moved||t-down.at>240)){let q=worldPoint(down);if(game.party)game.partySteer(q.x,q.y);else game.move(q.x,q.y)}
-  game.step(dt);
+  for(let remaining=dt;remaining>1e-6;){
+    const step=Math.min(.05,remaining);
+    game.step(step);
+    remaining-=step;
+  }
   if(seenStage!==game.stageSerial){
     seenStage=game.stageSerial;resize();down=null;cx=game.zone?1100:game.p.x;cy=game.zone?950:game.p.y;
     passCaption('');
