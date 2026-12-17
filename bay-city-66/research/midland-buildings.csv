@@ -1,0 +1,8 @@
+id,address,parcel_id,construction_date_source,stories,roofline_ft,roofline_m,firewall_above_roof_in,source,source_page,target_1966_status,tenant_1966,width_m,depth_m
+MID-501-505,501–505 E Midland,160-020-267-005-00,pre-1912; fire insurance maps,2,28,8.5344,18,BLD-001,1,pre-1966 construction; later dimensions proxy; verify,,,
+MID-506,506 E Midland,160-020-403-003-00,1891; building faceplate,2,32,9.7536,,BLD-001,1,Guntermann Building; later dimensions proxy; verify,,,
+MID-507,507 E Midland,160-020-267-006-00,pre-1912; fire insurance maps,3,38,11.5824,18,BLD-001,1,pre-1966 construction; later dimensions proxy; verify,,,
+MID-508,508 E Midland,160-020-403-004-00,pre-1912; fire insurance maps,2,32,9.7536,6,BLD-001,1,pre-1966 construction; later dimensions proxy; verify,,,
+MID-404-406,404–406 E Midland,160-020-402-002-00,pre-1912; fire insurance maps,2,30,9.144,12,BLD-001,1,parcel ID and later dimensions need recheck,,,
+MID-500-502,500–502 E Midland,160-020-403-001-00,1924?; fire insurance maps,1,,,,BLD-001,1,uncertain construction year; verify footprint,,,
+MID-401,401 E Midland,160-020-266-003-00,1983; Polk directories,,,,,BLD-001,1,exclude later building; research predecessor,,,
