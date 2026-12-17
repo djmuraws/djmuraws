@@ -1,0 +1,2293 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "atlas": "Bay-City-Then-and-Now.html, Library version 17",
+    "sha256": "063c6c2127697dce551594debb82ef9f1c0dcda24751b3cb98e930841d73a3a2",
+    "source_date": "2026-11-23",
+    "trace_count": 36,
+    "unique_features": 22,
+    "atlas_parcel_count": 1054,
+    "midland_reference_count": 10,
+    "rights": "LOC Sanborn source credit; county geometry redistribution terms not independently confirmed; modern points are staging references"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88977663316584,
+              43.599172072864526
+            ],
+            [
+              -83.88939439698493,
+              43.59914067294577
+            ],
+            [
+              -83.88941374371859,
+              43.599007073108254
+            ],
+            [
+              -83.8897959798995,
+              43.59903827309686
+            ],
+            [
+              -83.88977663316584,
+              43.599172072864526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "park-hotel",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            269.9,
+            303.43
+          ],
+          [
+            283.73,
+            305
+          ],
+          [
+            283.03,
+            311.68
+          ],
+          [
+            269.2,
+            310.12
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88975673366835,
+              43.59917047286907
+            ],
+            [
+              -83.88935459798995,
+              43.59913727295359
+            ],
+            [
+              -83.88937422110553,
+              43.59900307310855
+            ],
+            [
+              -83.88977635678393,
+              43.59903607309819
+            ],
+            [
+              -83.88975673366835,
+              43.59917047286907
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "park-hotel",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            270.62,
+            303.51
+          ],
+          [
+            285.17,
+            305.17
+          ],
+          [
+            284.46,
+            311.88
+          ],
+          [
+            269.91,
+            310.23
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.8897959798995,
+              43.59903827309686
+            ],
+            [
+              -83.88948201005026,
+              43.5990126731074
+            ],
+            [
+              -83.88949223618091,
+              43.59894247308043
+            ],
+            [
+              -83.88980620603016,
+              43.59896827309986
+            ],
+            [
+              -83.8897959798995,
+              43.59903827309686
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "818-water",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            269.2,
+            310.12
+          ],
+          [
+            280.56,
+            311.4
+          ],
+          [
+            280.19,
+            314.91
+          ],
+          [
+            268.83,
+            313.62
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88977635678393,
+              43.59903607309819
+            ],
+            [
+              -83.88946763819096,
+              43.59901067310776
+            ],
+            [
+              -83.88947952261307,
+              43.59893007306715
+            ],
+            [
+              -83.88978824120603,
+              43.5989554730916
+            ],
+            [
+              -83.88977635678393,
+              43.59903607309819
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "818-water",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            269.91,
+            310.23
+          ],
+          [
+            281.08,
+            311.5
+          ],
+          [
+            280.65,
+            315.53
+          ],
+          [
+            269.48,
+            314.26
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88980620603016,
+              43.59896827309986
+            ],
+            [
+              -83.88941484924624,
+              43.59893607307389
+            ],
+            [
+              -83.88942507537689,
+              43.59886607295799
+            ],
+            [
+              -83.88981643216081,
+              43.598898273021426
+            ],
+            [
+              -83.88980620603016,
+              43.59896827309986
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "816-water",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            268.83,
+            313.62
+          ],
+          [
+            282.99,
+            315.23
+          ],
+          [
+            282.62,
+            318.73
+          ],
+          [
+            268.46,
+            317.12
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88978824120603,
+              43.5989554730916
+            ],
+            [
+              -83.88938610552765,
+              43.59892247305774
+            ],
+            [
+              -83.88939605527639,
+              43.59885527293286
+            ],
+            [
+              -83.88979819095478,
+              43.59888827300356
+            ],
+            [
+              -83.88978824120603,
+              43.5989554730916
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "816-water",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            269.48,
+            314.26
+          ],
+          [
+            284.03,
+            315.91
+          ],
+          [
+            283.67,
+            319.27
+          ],
+          [
+            269.12,
+            317.62
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88981643216081,
+              43.598898273021426
+            ],
+            [
+              -83.8895842713568,
+              43.59887907298568
+            ],
+            [
+              -83.8895933919598,
+              43.598815472823496
+            ],
+            [
+              -83.88982555276382,
+              43.59883447287899
+            ],
+            [
+              -83.88981643216081,
+              43.598898273021426
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "814-water",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            268.46,
+            317.12
+          ],
+          [
+            276.86,
+            318.08
+          ],
+          [
+            276.53,
+            321.26
+          ],
+          [
+            268.13,
+            320.31
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88979819095478,
+              43.59888827300356
+            ],
+            [
+              -83.88954557788945,
+              43.5988674729611
+            ],
+            [
+              -83.8895555276382,
+              43.59880047277545
+            ],
+            [
+              -83.88980786432161,
+              43.59882127284107
+            ],
+            [
+              -83.88979819095478,
+              43.59888827300356
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "814-water",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            269.12,
+            317.62
+          ],
+          [
+            278.26,
+            318.66
+          ],
+          [
+            277.9,
+            322.01
+          ],
+          [
+            268.77,
+            320.97
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88982555276382,
+              43.59883447287899
+            ],
+            [
+              -83.889498040201,
+              43.59880767279898
+            ],
+            [
+              -83.88950771356785,
+              43.59874067254674
+            ],
+            [
+              -83.88983522613066,
+              43.59876767265737
+            ],
+            [
+              -83.88982555276382,
+              43.59883447287899
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "812-water",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            268.13,
+            320.31
+          ],
+          [
+            279.98,
+            321.65
+          ],
+          [
+            279.63,
+            325
+          ],
+          [
+            267.78,
+            323.65
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88980786432161,
+              43.59882127284107
+            ],
+            [
+              -83.88947592964824,
+              43.59879387275313
+            ],
+            [
+              -83.88948587939699,
+              43.59872667248461
+            ],
+            [
+              -83.88981781407035,
+              43.598754072603164
+            ],
+            [
+              -83.88980786432161,
+              43.59882127284107
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "812-water",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            268.77,
+            320.97
+          ],
+          [
+            280.78,
+            322.34
+          ],
+          [
+            280.42,
+            325.7
+          ],
+          [
+            268.41,
+            324.33
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88983522613066,
+              43.59876767265737
+            ],
+            [
+              -83.88950771356785,
+              43.59874067254674
+            ],
+            [
+              -83.88951738693468,
+              43.59867387222098
+            ],
+            [
+              -83.88984489949749,
+              43.59870067236058
+            ],
+            [
+              -83.88983522613066,
+              43.59876767265737
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "810-water",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            267.78,
+            323.65
+          ],
+          [
+            279.63,
+            325
+          ],
+          [
+            279.28,
+            328.34
+          ],
+          [
+            267.43,
+            327
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88981781407035,
+              43.598754072603164
+            ],
+            [
+              -83.88948587939699,
+              43.59872667248461
+            ],
+            [
+              -83.88949610552764,
+              43.59865607212166
+            ],
+            [
+              -83.88982804020101,
+              43.598683472272356
+            ],
+            [
+              -83.88981781407035,
+              43.598754072603164
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "810-water",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            268.41,
+            324.33
+          ],
+          [
+            280.42,
+            325.7
+          ],
+          [
+            280.05,
+            329.23
+          ],
+          [
+            268.04,
+            327.86
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88984489949749,
+              43.59870067236058
+            ],
+            [
+              -83.88945354271357,
+              43.59866867219252
+            ],
+            [
+              -83.88947288944725,
+              43.5985348713054
+            ],
+            [
+              -83.88986424623116,
+              43.59856707154607
+            ],
+            [
+              -83.88984489949749,
+              43.59870067236058
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wenonah-theatre",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            267.43,
+            327
+          ],
+          [
+            281.59,
+            328.6
+          ],
+          [
+            280.89,
+            335.29
+          ],
+          [
+            266.73,
+            333.68
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88982804020101,
+              43.598683472272356
+            ],
+            [
+              -83.88942618090452,
+              43.59865027208816
+            ],
+            [
+              -83.88944718592965,
+              43.598505871073904
+            ],
+            [
+              -83.88984932160804,
+              43.598539071337775
+            ],
+            [
+              -83.88982804020101,
+              43.598683472272356
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wenonah-theatre",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            268.04,
+            327.86
+          ],
+          [
+            282.58,
+            329.52
+          ],
+          [
+            281.82,
+            336.74
+          ],
+          [
+            267.27,
+            335.08
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88986424623116,
+              43.59856707154607
+            ],
+            [
+              -83.88953673366835,
+              43.59854007134544
+            ],
+            [
+              -83.889546959799,
+              43.59847007076883
+            ],
+            [
+              -83.88987447236181,
+              43.598496870999206
+            ],
+            [
+              -83.88986424623116,
+              43.59856707154607
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "804-water",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            266.73,
+            333.68
+          ],
+          [
+            278.58,
+            335.03
+          ],
+          [
+            278.21,
+            338.53
+          ],
+          [
+            266.36,
+            337.19
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88984932160804,
+              43.598539071337775
+            ],
+            [
+              -83.88945188442212,
+              43.598506271077184
+            ],
+            [
+              -83.88946183417086,
+              43.59843907048746
+            ],
+            [
+              -83.88985927135678,
+              43.59847187078468
+            ],
+            [
+              -83.88984932160804,
+              43.598539071337775
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "804-water",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            267.27,
+            335.08
+          ],
+          [
+            281.65,
+            336.72
+          ],
+          [
+            281.29,
+            340.08
+          ],
+          [
+            266.91,
+            338.44
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88987447236181,
+              43.598496870999206
+            ],
+            [
+              -83.88954226130654,
+              43.598469670765304
+            ],
+            [
+              -83.88955110552764,
+              43.59840927020192
+            ],
+            [
+              -83.88988331658292,
+              43.598436470463135
+            ],
+            [
+              -83.88987447236181,
+              43.598496870999206
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "802-water",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            266.36,
+            337.19
+          ],
+          [
+            278.38,
+            338.55
+          ],
+          [
+            278.06,
+            341.57
+          ],
+          [
+            266.04,
+            340.21
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88985927135678,
+              43.59847187078468
+            ],
+            [
+              -83.88946183417086,
+              43.59843907048746
+            ],
+            [
+              -83.88947067839196,
+              43.598378669893364
+            ],
+            [
+              -83.8898681155779,
+              43.5984114702235
+            ],
+            [
+              -83.88985927135678,
+              43.59847187078468
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "802-water",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            266.91,
+            338.44
+          ],
+          [
+            281.29,
+            340.08
+          ],
+          [
+            280.97,
+            343.1
+          ],
+          [
+            266.59,
+            341.46
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88988331658292,
+              43.598436470463135
+            ],
+            [
+              -83.889491959799,
+              43.598404270152564
+            ],
+            [
+              -83.88950384422111,
+              43.59832146927484
+            ],
+            [
+              -83.88989520100503,
+              43.59835366962972
+            ],
+            [
+              -83.88988331658292,
+              43.598436470463135
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "800-water",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            266.04,
+            340.21
+          ],
+          [
+            280.2,
+            341.82
+          ],
+          [
+            279.77,
+            345.96
+          ],
+          [
+            265.61,
+            344.35
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.8898681155779,
+              43.5984114702235
+            ],
+            [
+              -83.88947067839196,
+              43.598378669893364
+            ],
+            [
+              -83.88948311557789,
+              43.59829466896633
+            ],
+            [
+              -83.88988055276383,
+              43.59832746934227
+            ],
+            [
+              -83.8898681155779,
+              43.5984114702235
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "800-water",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            266.59,
+            341.46
+          ],
+          [
+            280.97,
+            343.1
+          ],
+          [
+            280.52,
+            347.3
+          ],
+          [
+            266.14,
+            345.66
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88982334170855,
+              43.59807686601645
+            ],
+            [
+              -83.88904974874373,
+              43.59801346500961
+            ],
+            [
+              -83.88911193467337,
+              43.59758325641312
+            ],
+            [
+              -83.88989022613066,
+              43.59764705788226
+            ],
+            [
+              -83.88986756281408,
+              43.59780326119357
+            ],
+            [
+              -83.88994494974875,
+              43.597809461316636
+            ],
+            [
+              -83.88993057788946,
+              43.59790826319157
+            ],
+            [
+              -83.88984876884423,
+              43.59790166307137
+            ],
+            [
+              -83.88982334170855,
+              43.59807686601645
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wenonah-hotel-trace",
+        "edition": 1912,
+        "sheet": "12-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            268.21,
+            358.19
+          ],
+          [
+            296.2,
+            361.36
+          ],
+          [
+            293.95,
+            382.87
+          ],
+          [
+            265.79,
+            379.68
+          ],
+          [
+            266.61,
+            371.87
+          ],
+          [
+            263.81,
+            371.56
+          ],
+          [
+            264.33,
+            366.62
+          ],
+          [
+            267.29,
+            366.95
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88984407035177,
+              43.59804866557686
+            ],
+            [
+              -83.88906439698494,
+              43.59799426469152
+            ],
+            [
+              -83.88912934673367,
+              43.59755325569891
+            ],
+            [
+              -83.88992726130654,
+              43.59761225708929
+            ],
+            [
+              -83.8899090201005,
+              43.59776746047046
+            ],
+            [
+              -83.88999386934674,
+              43.59777446061353
+            ],
+            [
+              -83.88997314070352,
+              43.597949263922
+            ],
+            [
+              -83.88986424623116,
+              43.59794366382388
+            ],
+            [
+              -83.88984407035177,
+              43.59804866557686
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wenonah-hotel-trace",
+        "edition": 1950,
+        "sheet": "50-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            267.46,
+            359.6
+          ],
+          [
+            295.67,
+            362.32
+          ],
+          [
+            293.32,
+            384.37
+          ],
+          [
+            264.45,
+            381.42
+          ],
+          [
+            265.11,
+            373.66
+          ],
+          [
+            262.04,
+            373.31
+          ],
+          [
+            262.79,
+            364.57
+          ],
+          [
+            266.73,
+            364.85
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88998032663316,
+              43.59753505525835
+            ],
+            [
+              -83.88971610552764,
+              43.59751345472833
+            ],
+            [
+              -83.88971030150755,
+              43.597554855737386
+            ],
+            [
+              -83.88960085427136,
+              43.597545855520444
+            ],
+            [
+              -83.88961771356784,
+              43.597431052635166
+            ],
+            [
+              -83.88999082914573,
+              43.597461653425654
+            ],
+            [
+              -83.88998032663316,
+              43.59753505525835
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "water-garage",
+        "edition": 1912,
+        "sheet": "12-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            262.53,
+            385.28
+          ],
+          [
+            272.09,
+            386.36
+          ],
+          [
+            272.3,
+            384.29
+          ],
+          [
+            276.26,
+            384.74
+          ],
+          [
+            275.65,
+            390.48
+          ],
+          [
+            262.15,
+            388.95
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88991869346734,
+              43.59760485691809
+            ],
+            [
+              -83.88960748743719,
+              43.59757925631876
+            ],
+            [
+              -83.88961771356784,
+              43.59751025464914
+            ],
+            [
+              -83.8896453517588,
+              43.59728924876894
+            ],
+            [
+              -83.88994716080403,
+              43.59731404946923
+            ],
+            [
+              -83.88993361809045,
+              43.5974062519831
+            ],
+            [
+              -83.8899435678392,
+              43.59746705356354
+            ],
+            [
+              -83.88991869346734,
+              43.59760485691809
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "water-garage",
+        "edition": 1950,
+        "sheet": "50-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            264.76,
+            381.79
+          ],
+          [
+            276.02,
+            383.07
+          ],
+          [
+            275.65,
+            386.52
+          ],
+          [
+            274.65,
+            397.57
+          ],
+          [
+            263.73,
+            396.33
+          ],
+          [
+            264.22,
+            391.72
+          ],
+          [
+            263.86,
+            388.68
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88953065326633,
+              43.59749165418553
+            ],
+            [
+              -83.88942590452262,
+              43.59748305396923
+            ],
+            [
+              -83.88941484924624,
+              43.597559655852535
+            ],
+            [
+              -83.88913266331659,
+              43.59753645529242
+            ],
+            [
+              -83.88916306532664,
+              43.597326049804416
+            ],
+            [
+              -83.88936344221106,
+              43.59734245025863
+            ],
+            [
+              -83.88935653266333,
+              43.59739045156234
+            ],
+            [
+              -83.88954309045226,
+              43.59740565196719
+            ],
+            [
+              -83.88953065326633,
+              43.59749165418553
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "steam-laundry",
+        "edition": 1912,
+        "sheet": "12-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            278.8,
+            387.45
+          ],
+          [
+            282.59,
+            387.88
+          ],
+          [
+            282.99,
+            384.05
+          ],
+          [
+            293.2,
+            385.21
+          ],
+          [
+            292.1,
+            395.73
+          ],
+          [
+            284.85,
+            394.91
+          ],
+          [
+            285.1,
+            392.51
+          ],
+          [
+            278.35,
+            391.75
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88953811557789,
+              43.597466853558444
+            ],
+            [
+              -83.8894485678392,
+              43.597459653374464
+            ],
+            [
+              -83.88943917085427,
+              43.59752205494028
+            ],
+            [
+              -83.88913736180905,
+              43.59749725432571
+            ],
+            [
+              -83.88916804020101,
+              43.597289848786
+            ],
+            [
+              -83.88956354271357,
+              43.59732584979885
+            ],
+            [
+              -83.88953811557789,
+              43.597466853558444
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "steam-laundry",
+        "edition": 1950,
+        "sheet": "50-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            278.53,
+            388.69
+          ],
+          [
+            281.77,
+            389.05
+          ],
+          [
+            282.11,
+            385.93
+          ],
+          [
+            293.03,
+            387.17
+          ],
+          [
+            291.92,
+            397.54
+          ],
+          [
+            277.61,
+            395.74
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88935459798995,
+              43.59733865015377
+            ],
+            [
+              -83.88916361809046,
+              43.59732284971527
+            ],
+            [
+              -83.88917190954774,
+              43.597265648093035
+            ],
+            [
+              -83.88936316582915,
+              43.59728124854085
+            ],
+            [
+              -83.88935459798995,
+              43.59733865015377
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "buggy-shed",
+        "edition": 1912,
+        "sheet": "12-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            285.17,
+            395.1
+          ],
+          [
+            292.08,
+            395.89
+          ],
+          [
+            291.78,
+            398.75
+          ],
+          [
+            284.86,
+            397.97
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.8908321356784,
+              43.59926187254174
+            ],
+            [
+              -83.88999912060302,
+              43.59919347279977
+            ],
+            [
+              -83.89013675879397,
+              43.59824446835634
+            ],
+            [
+              -83.89132547738694,
+              43.59833566943346
+            ],
+            [
+              -83.89114140703518,
+              43.59868467227867
+            ],
+            [
+              -83.89098746231156,
+              43.59895227308912
+            ],
+            [
+              -83.8908321356784,
+              43.59926187254174
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wenonah-park-trace",
+        "edition": 1912,
+        "sheet": "12-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            231.71,
+            298.94
+          ],
+          [
+            261.85,
+            302.36
+          ],
+          [
+            256.87,
+            349.81
+          ],
+          [
+            213.86,
+            345.25
+          ],
+          [
+            220.52,
+            327.8
+          ],
+          [
+            226.09,
+            314.42
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.89084733668342,
+              43.59928407244128
+            ],
+            [
+              -83.88997341708543,
+              43.59920867274915
+            ],
+            [
+              -83.89011907035176,
+              43.598218068018745
+            ],
+            [
+              -83.89138241206031,
+              43.598315269204534
+            ],
+            [
+              -83.89117263819097,
+              43.59871267241922
+            ],
+            [
+              -83.89101648241207,
+              43.59900227310857
+            ],
+            [
+              -83.89084733668342,
+              43.59928407244128
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "wenonah-park-trace",
+        "edition": 1950,
+        "sheet": "50-0039",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921195001:03921_01_1950-0039/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            231.16,
+            297.83
+          ],
+          [
+            262.78,
+            301.6
+          ],
+          [
+            257.51,
+            351.13
+          ],
+          [
+            211.8,
+            346.27
+          ],
+          [
+            219.39,
+            326.4
+          ],
+          [
+            225.04,
+            311.92
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.89136168341709,
+            43.59836106970883
+          ],
+          [
+            -83.89039683417086,
+            43.59828206881717
+          ],
+          [
+            -83.89052314070352,
+            43.59741185213123
+          ],
+          [
+            -83.8916427638191,
+            43.597503654485294
+          ],
+          [
+            -83.89148025125628,
+            43.597893462921036
+          ],
+          [
+            -83.89130198492462,
+            43.59826586862149
+          ],
+          [
+            -83.89050987437186,
+            43.598201067795216
+          ]
+        ]
+      },
+      "properties": {
+        "id": "waterfront-boom",
+        "edition": 1912,
+        "sheet": "12-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            212.55,
+            343.98
+          ],
+          [
+            247.46,
+            347.93
+          ],
+          [
+            242.89,
+            391.44
+          ],
+          [
+            202.38,
+            386.85
+          ],
+          [
+            208.26,
+            367.36
+          ],
+          [
+            214.71,
+            348.74
+          ],
+          [
+            243.37,
+            351.98
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.89129369346735,
+            43.59895867309392
+          ],
+          [
+            -83.89132851758795,
+            43.59874867258078
+          ],
+          [
+            -83.89139042713569,
+            43.59864087203268
+          ],
+          [
+            -83.89149545226131,
+            43.59842367034174
+          ],
+          [
+            -83.89158555276383,
+            43.598215067979645
+          ],
+          [
+            -83.891688919598,
+            43.59801066496361
+          ],
+          [
+            -83.89180582914574,
+            43.59777506062575
+          ]
+        ]
+      },
+      "properties": {
+        "id": "river-edge",
+        "edition": 1912,
+        "sheet": "12-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            215.01,
+            314.1
+          ],
+          [
+            213.75,
+            324.6
+          ],
+          [
+            211.51,
+            329.99
+          ],
+          [
+            207.71,
+            340.85
+          ],
+          [
+            204.45,
+            351.28
+          ],
+          [
+            200.71,
+            361.5
+          ],
+          [
+            196.48,
+            373.28
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.89118092964824,
+              43.59694003782305
+            ],
+            [
+              -83.8909711557789,
+              43.59692603734196
+            ],
+            [
+              -83.89099050251257,
+              43.59679223257976
+            ],
+            [
+              -83.89093135678392,
+              43.596787432403396
+            ],
+            [
+              -83.89095761306534,
+              43.59660562544146
+            ],
+            [
+              -83.89124118090453,
+              43.596619225981286
+            ],
+            [
+              -83.89118092964824,
+              43.59694003782305
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "oak-waterfront-1912",
+        "edition": 1912,
+        "sheet": "12-0041",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0041/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            219.09,
+            415.03
+          ],
+          [
+            226.68,
+            415.73
+          ],
+          [
+            225.98,
+            422.42
+          ],
+          [
+            228.12,
+            422.66
+          ],
+          [
+            227.17,
+            431.75
+          ],
+          [
+            216.91,
+            431.07
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -83.88566711055277,
+            43.6003838572101
+          ],
+          [
+            -83.88575472361809,
+            43.599778468081574
+          ],
+          [
+            -83.88581608040201,
+            43.599229472673656
+          ]
+        ]
+      },
+      "properties": {
+        "id": "rail-corridor",
+        "edition": 1912,
+        "sheet": "12-0040",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0040/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            418.59,
+            242.84
+          ],
+          [
+            415.42,
+            273.11
+          ],
+          [
+            413.2,
+            300.56
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88624474874372,
+              43.599808867680935
+            ],
+            [
+              -83.8859777638191,
+              43.599786867972405
+            ],
+            [
+              -83.88605984924624,
+              43.59922027270794
+            ],
+            [
+              -83.88632683417086,
+              43.59924207262443
+            ],
+            [
+              -83.88624474874372,
+              43.599808867680935
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "pm-freight",
+        "edition": 1912,
+        "sheet": "12-0040",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0040/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            397.69,
+            271.59
+          ],
+          [
+            407.35,
+            272.69
+          ],
+          [
+            404.38,
+            301.02
+          ],
+          [
+            394.72,
+            299.93
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88922690954774,
+              43.59359263008764
+            ],
+            [
+              -83.88877806532663,
+              43.593559027058376
+            ],
+            [
+              -83.88881012562814,
+              43.593245597899596
+            ],
+            [
+              -83.88942175879397,
+              43.593272600475935
+            ],
+            [
+              -83.88948449748744,
+              43.593304203475824
+            ],
+            [
+              -83.88947703517589,
+              43.59335620837623
+            ],
+            [
+              -83.88935763819096,
+              43.59337280993111
+            ],
+            [
+              -83.88934492462312,
+              43.59346061807903
+            ],
+            [
+              -83.88926449748745,
+              43.593457417784315
+            ],
+            [
+              -83.88922690954774,
+              43.59359263008764
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "city-hall-trace",
+        "edition": 1912,
+        "sheet": "12-0048",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0048/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            289.79,
+            582.39
+          ],
+          [
+            306.03,
+            584.07
+          ],
+          [
+            304.87,
+            599.74
+          ],
+          [
+            282.74,
+            598.39
+          ],
+          [
+            280.47,
+            596.81
+          ],
+          [
+            280.74,
+            594.21
+          ],
+          [
+            285.06,
+            593.38
+          ],
+          [
+            285.52,
+            588.99
+          ],
+          [
+            288.43,
+            589.15
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.88931010050251,
+              43.594011066237634
+            ],
+            [
+              -83.88871532663318,
+              43.59396226217117
+            ],
+            [
+              -83.88874932160805,
+              43.59372784208717
+            ],
+            [
+              -83.8893440954774,
+              43.59377664634374
+            ],
+            [
+              -83.88931010050251,
+              43.594011066237634
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "armory-trace",
+        "edition": 1912,
+        "sheet": "12-0048",
+        "source": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411m:g4114m:g4114bm:g03921191201:03921_01_1912-0048/full/1800,/0/default.jpg",
+        "atlas_points": [
+          [
+            286.78,
+            561.47
+          ],
+          [
+            308.3,
+            563.91
+          ],
+          [
+            307.07,
+            575.63
+          ],
+          [
+            285.55,
+            573.19
+          ]
+        ],
+        "accuracy": "Approximate archival trace; not surveyed, not verified for 1966",
+        "scope": "east bank / later expansion"
+      }
+    }
+  ]
+}
