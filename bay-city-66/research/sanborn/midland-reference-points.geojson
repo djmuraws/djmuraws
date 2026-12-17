@@ -1,0 +1,225 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "atlas": "Bay-City-Then-and-Now.html, Library version 17",
+    "sha256": "063c6c2127697dce551594debb82ef9f1c0dcda24751b3cb98e930841d73a3a2",
+    "source_date": "2026-11-23",
+    "trace_count": 36,
+    "unique_features": 22,
+    "atlas_parcel_count": 1054,
+    "midland_reference_count": 10,
+    "rights": "LOC Sanborn source credit; county geometry redistribution terms not independently confirmed; modern points are staging references"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89677628140704,
+          43.60217258949806
+        ]
+      },
+      "properties": {
+        "pin": "160-020-293-002-00",
+        "address": "903 E MIDLAND ST",
+        "atlas_center": [
+          16.64,
+          153.4
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89647557788945,
+          43.60218158902294
+        ]
+      },
+      "properties": {
+        "pin": "160-020-293-003-00",
+        "address": "907 E MIDLAND ST",
+        "atlas_center": [
+          27.52,
+          152.95
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89594050251257,
+          43.602109792776005
+        ]
+      },
+      "properties": {
+        "pin": "160-020-294-003-00",
+        "address": "917 E MIDLAND ST",
+        "atlas_center": [
+          46.88,
+          156.54
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89568484924624,
+          43.602080194298296
+        ]
+      },
+      "properties": {
+        "pin": "160-020-294-004-00",
+        "address": "927 E MIDLAND ST",
+        "atlas_center": [
+          56.13,
+          158.02
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89693907035176,
+          43.601644015042986
+        ]
+      },
+      "properties": {
+        "pin": "160-020-428-002-00",
+        "address": "804 E MIDLAND ST",
+        "atlas_center": [
+          10.75,
+          179.83
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89635286432161,
+          43.60159841702905
+        ]
+      },
+      "properties": {
+        "pin": "160-020-429-002-00",
+        "address": "910 E MIDLAND ST",
+        "atlas_center": [
+          31.96,
+          182.11
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89554886934674,
+          43.60155441891266
+        ]
+      },
+      "properties": {
+        "pin": "160-020-429-003-00",
+        "address": "960 E MIDLAND ST",
+        "atlas_center": [
+          61.05,
+          184.31
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89429851758794,
+          43.60151582053861
+        ]
+      },
+      "properties": {
+        "pin": "160-020-482-002-00",
+        "address": "966 E MIDLAND ST",
+        "atlas_center": [
+          106.29,
+          186.24
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89578075376885,
+          43.60273955693521
+        ]
+      },
+      "properties": {
+        "pin": "160-020-503-014-00",
+        "address": "MIDLAND ST RR/ROW",
+        "atlas_center": [
+          52.66,
+          125.05
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.89430680904523,
+          43.60216219004545
+        ]
+      },
+      "properties": {
+        "pin": "160-021-152-001-00",
+        "address": "963 E MIDLAND ST",
+        "atlas_center": [
+          105.99,
+          153.92
+        ],
+        "snapshot": "2026-11-23",
+        "status": "Modern parcel reference only; not 1966 building footprint",
+        "source": "https://services9.arcgis.com/VCZSohy9bsHzD6Fq/arcgis/rest/services/Parcels/FeatureServer/0"
+      }
+    }
+  ]
+}
