@@ -1,0 +1,13 @@
+id,backlog_group,priority,source,title,license_as_listed,use,status,period_fit
+VEH-001,1-15,M0,https://kenney.nl/assets/racing-pack,Kenney Racing Pack,CC0,Top-down vehicle and road sprite candidates,source located; archive not acquired,placeholder
+VEH-002,1-15,M0,https://opengameart.org/content/top-down-cars-0,Top Down Cars,CC0,Alternate traffic sprites,source located; archive not acquired,inspect silhouettes
+VEH-003,1-15,M0,https://opengameart.org/content/top-view-car-truck-sprites,Top View Car Truck Sprites,CC0,Cars and delivery trucks,source located; archive not acquired,inspect silhouettes
+VEH-004,1-15,M0,https://opengameart.org/content/tiny-cars-0,Tiny Cars,CC0,Small overhead traffic sprite alternatives,source located; archive not acquired,inspect silhouettes
+VEH-005,1-15,M3,https://kenney.nl/assets/car-kit,Kenney Car Kit,CC0,3D vehicle placeholders if needed,source located; archive not acquired,modern generic
+VEH-006,1-15,M3,https://quaternius.com/packs/cars.html,Quaternius Cars Pack,CC0,Eight 3D vehicle models,source located; archive not acquired,inspect models
+ENV-001,16-35,M1,https://kenney.nl/assets/retro-urban-kit,Kenney Retro Urban Kit,CC0,Future 3D urban modular buildings,source located; archive not acquired,visual reference not historical
+ENV-002,16-35,M1,https://kenney.nl/assets/city-kit-roads,Kenney City Kit Roads,CC0,Future 3D road and intersection pieces,source located; archive not acquired,remove anachronisms
+GAME-001,66-85,M2,https://github.com/Mugen87/yuka/blob/master/package.json,Yuka,MIT,JavaScript steering and navigation if simple traffic insufficient,license metadata checked; not integrated,not applicable
+GAME-002,66-85,M3,https://github.com/godotengine/godot-demo-projects,Godot demo projects,MIT,Possible 3D navigation and vehicle examples,source located; not integrated,not applicable
+GAME-003,66-85,M3,https://github.com/gdquest-demos/godot-4-3d-third-person-controller,GDQuest third-person controller,MIT code; assets separately licensed,Possible 3D controller; audit asset licenses,source located; not integrated,not applicable
+GAME-004,66-85,M3,https://github.com/Dechode/Godot-Advanced-Vehicle,Godot Advanced Vehicle,MIT,Possible 3D vehicle controller,source located; not integrated,not applicable
